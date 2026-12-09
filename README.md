@@ -1,6 +1,6 @@
 <!-- ===== HERO HEADER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1A1B27,75:1F6FEB,100:7AA2F7&height=220&section=header&text=Akmal%20Zahir&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Game%20%26%20XR%20Developer%20%E2%80%A2%20Mobile%20%26%20Full-Stack%20Builder&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Akmal Zahir Header" />
+  <img src="./banner.png" width="100%" alt="Akmal Zahir Banner" />
 </p>
 
 <!-- ===== TYPING SUBTITLE ===== -->
