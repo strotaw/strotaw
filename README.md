@@ -187,17 +187,19 @@ const strotaw = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=strotaw&theme=tokyonight" width="92%" alt="Profile Details" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D Isometric Contribution Skyline" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=strotaw&theme=tokyonight" width="45%" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=strotaw&theme=tokyonight" width="45%" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=strotaw&theme=tokyonight&utcOffset=7" width="46%" alt="Productive Time (WIB)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=strotaw&theme=tokyonight" width="46%" alt="Most Commit Language" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=strotaw&theme=tokyonight&hide_border=true" width="60%" alt="GitHub Streak" />
 </p>
+
+### 👾 Contribution Arcade
 
 <p align="center">
   <picture>
