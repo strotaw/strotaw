@@ -200,7 +200,11 @@ const strotaw = {
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/strotaw/strotaw/output/snake-dark.svg" width="92%" alt="Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strotaw/strotaw/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/strotaw/strotaw/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/strotaw/strotaw/output/pacman-contribution-graph-dark.svg" width="92%" alt="Pac-Man Contribution Graph" />
+  </picture>
 </p>
 
 <!-- ===== FOOTER ===== -->
