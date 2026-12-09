@@ -1,159 +1,209 @@
-<!-- ===== BANNER ===== -->
+<!-- ===== HERO HEADER ===== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/strotaw/strotaw/main/banner.png" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1A1B27,75:1F6FEB,100:7AA2F7&height=220&section=header&text=Akmal%20Zahir&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Game%20%26%20XR%20Developer%20%E2%80%A2%20Mobile%20%26%20Full-Stack%20Builder&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Akmal Zahir Header" />
 </p>
 
-<!-- ===== TYPING HEADER (INTERACTIVE) ===== -->
+<!-- ===== TYPING SUBTITLE ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+strotaw!;Game+Developer+%26+Creative+Coder;Interactive+Apps+%7C+Games+%7C+Experiments;Always+Exploring+New+Ideas" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Building+interactive+worlds+in+Unity+VR%2C+Cocos+%26+Defold;Shipping+mobile+%26+web+apps+with+Flutter%2C+Laravel+%26+Next.js;Turning+creative+ideas+into+playable+%26+usable+products" alt="Typing Animation" />
 </p>
 
----
-
-## 👋 About Me
-Hi! I’m **strotaw (Akmal Zahir)** —  
-I enjoy building **interactive apps, small games, and creative coding experiments**.  
-I focus on **logic, visuals, and user interaction** rather than just static apps.
-
----
-
-## 🧠 What I Do
-- 🎮 Build **small games & interactive experiences**
-- 📱 Mobile / **Flutter UI prototyping**
-- 🧩 Creative logic & experimental ideas
-- 🛠️ Learning by building & iterating
-
----
-
-## 🛠️ Tech Stack
-
-### 👨‍💻 Languages
+<!-- ===== SOCIAL & BADGES ===== -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dart,js,php,python,cs,html,css,ts,lua" />
+  <a href="https://www.linkedin.com/in/akmal-zahir2013/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/s.trotaw">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:akmalzahir931@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=strotaw&label=PROFILE%20VIEWS&style=for-the-badge&color=1F6FEB" alt="Profile Views" />
 </p>
 
----
+<br />
 
-### 🧩 Frameworks & Game Engines
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,laravel,dotnet,adonis,nextjs,unity,firebase" />
-  <img src="https://skills.syvixor.com/api/icons?i=gdevelop" />
-  <img src="https://skills.syvixor.com/api/icons?i=defold" />
-</p>
+<!-- ===== ABOUT BENTO ===== -->
+<table>
+  <tr>
+    <td width="52%" valign="top">
 
----
+### 🧑‍💻 Whoami
 
-### 🛠 Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker,postman,androidstudio,ubuntu" />
-</p>
+```ts
+const strotaw = {
+  name: "Akmal Zahir",
+  role: "Game, XR & Full-Stack Developer",
+  focus: [
+    "Unity VR / OpenXR Systems",
+    "2D & 3D Game Prototyping",
+    "Flutter Cross-Platform Mobile",
+    "Laravel & Next.js Web Apps"
+  ],
+  mindset: "Learn by building & shipping",
+  openFor: "Collaboration & New Challenges"
+};
+```
 
----
+  </td>
+    <td width="48%" valign="top">
 
-### 🧠 Concepts & Focus
-<p align="center">
-  <img src="https://img.shields.io/badge/Game%20Logic-000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend%20Development-000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Gameplay%20Systems-000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interactive%20UI-000?style=for-the-badge" />
-</p>
+### 🎯 What I Build
 
+- 🥽 **XR & VR Experiences** — Hand tracking, URP shaders, and OpenXR interactions in Unity.
+- 🎮 **Games & Interactive Logic** — Arcade, puzzle, and animation experiments across Cocos Creator, Defold, and GDevelop.
+- 📱 **Mobile Applications** — Cross-platform UI and client apps with Flutter & Dart.
+- 🌐 **Full-Stack Web Systems** — Financing dashboards, REST APIs, and modern frontends with Laravel, Next.js, and AdonisJS.
 
----
+  </td>
+  </tr>
+</table>
 
+<br />
+
+<!-- ===== TECH STACK ===== -->
+## ⚡ Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center" width="160"><b>🎮 Game & XR</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=unity,cs,lua&theme=dark" alt="Game & XR" />
+      <img src="https://skills.syvixor.com/api/icons?i=gdevelop" alt="GDevelop" />
+      <img src="https://img.shields.io/badge/Defold-1A1B27?style=for-the-badge&logo=defold&logoColor=white" alt="Defold" />
+      <img src="https://img.shields.io/badge/Cocos%20Creator-55C2E1?style=for-the-badge&logo=cocos&logoColor=white" alt="Cocos Creator" />
+      <img src="https://img.shields.io/badge/OpenXR-1A1B27?style=for-the-badge" alt="OpenXR" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>📱 Mobile & Web</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=flutter,dart,nextjs,react,ts,tailwind,html,css&theme=dark" alt="Mobile & Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Backend & APIs</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=laravel,php,adonis,js&theme=dark" alt="Backend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 Tools & OS</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,ubuntu&theme=dark" alt="Tools" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- ===== FEATURED PROJECTS GRID ===== -->
 ## 🚀 Featured Projects
 
-### 🎯 Games & Interactive Apps
-<details>
-<summary><b>🎲 secret_word</b> — game with visuals & UI interactions</summary>
+### 🎮 Games, XR & Interactive Experiments
 
-- Focus on interaction & visuals  
-- Asset-driven UI  
-🔗 https://github.com/strotaw/secret_word
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/EDU-VR-TEST"><b>🥽 EDU-VR-TEST</b></a>
+      <br />
+      <sub><code>Unity</code> • <code>C#</code> • <code>OpenXR</code> • <code>URP</code> • <code>HLSL</code></sub>
+      <p>Educational VR/XR prototype featuring Unity XR Interaction Toolkit, Meta OpenXR, Hand Tracking, and AR Foundation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/Pizza_Frenzy"><b>🍕 Pizza_Frenzy</b></a>
+      <br />
+      <sub><code>Cocos Creator</code> • <code>TypeScript</code></sub>
+      <p>Arcade-style game project built with Cocos Creator and TypeScript.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/Arsitek-Dunia-Blok"><b>🧱 Arsitek-Dunia-Blok</b></a>
+      <br />
+      <sub><code>GDevelop</code> • <code>Game Design</code></sub>
+      <p>Block-world puzzle game with multi-tier difficulty levels (<i>Mudah</i>, <i>Sedang</i>, <i>Menengah</i>), profile UI, and audio systems.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/panthera_test"><b>🐆 panthera_test</b></a>
+      <br />
+      <sub><code>Defold</code> • <code>Lua</code> • <code>Panthera</code></sub>
+      <p>Runtime animation and UI integration experiment using Panthera inside the Defold engine.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/SnakeNoun"><b>🐍 SnakeNoun</b></a>
+      <br />
+      <sub><code>2D Game</code> • <code>Visual Assets</code></sub>
+      <p>Asset-driven snake & word/letter visual game prototype.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/path_of_hope"><b>🌄 path_of_hope</b></a>
+      <br />
+      <sub><code>2D Game</code> • <code>Environment Art</code></sub>
+      <p>2D game environment and visual asset exploration project.</p>
+    </td>
+  </tr>
+</table>
 
-</details>
+### 📱 Mobile & Full-Stack Web Applications
 
-<details>
-<summary><b>🐍 SnakeNoun</b> — snake-style project (fork)</summary>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/sijalink_mobile"><b>📱 sijalink_mobile</b></a>
+      <br />
+      <sub><code>Flutter</code> • <code>Dart</code> • <code>Cross-Platform</code></sub>
+      <p>Mobile application built with Flutter targeting Android, iOS, and Web.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/itho_gabungan"><b>🌐 itho_gabungan</b></a>
+      <br />
+      <sub><code>Next.js</code> • <code>React</code> • <code>Tailwind</code> • <code>AdonisJS</code> • <code>TS</code></sub>
+      <p>Full-stack monorepo combining a Next.js + Tailwind CSS frontend with an AdonisJS TypeScript backend.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/credfast"><b>💳 credfast</b></a>
+      <br />
+      <sub><code>Laravel</code> • <code>PHP</code> • <code>Blade</code> • <code>JavaScript</code></sub>
+      <p>Motorcycle financing & installment platform with admin dashboard, contracts, payments, insurance, and reporting.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/strotaw/kredit_motor_akmal"><b>🏍️ kredit_motor_akmal</b></a>
+      <br />
+      <sub><code>Laravel</code> • <code>PHP</code> • <code>Blade</code></sub>
+      <p>Motorcycle credit & installment management web application built on Laravel.</p>
+    </td>
+  </tr>
+</table>
 
-- Visual & asset exploration  
-- Gameplay experiment  
-🔗 https://github.com/strotaw/SnakeNoun
+<br />
 
-</details>
+<!-- ===== GITHUB ANALYTICS ===== -->
+## 📊 GitHub Analytics
 
----
-
-### 🔧 Utility / Others
-<details>
-<summary><b>🔤 synonym-swap</b> — creative visual / logic repo</summary>
-
-- Word manipulation experiment  
-- Logic-focused  
-🔗 https://github.com/strotaw/synonym-swap
-
-</details>
-
-<details>
-<summary><b>🧠 guess_the_name</b> — Flutter starter project</summary>
-
-- Flutter structure practice  
-🔗 https://github.com/strotaw/guess_the_name
-
-</details>
-
-<details>
-<summary><b>🗂️ timeliner</b> — Flutter boilerplate</summary>
-
-- App skeleton & layout  
-🔗 https://github.com/strotaw/timeliner
-
-</details>
-
-<details>
-<summary><b>📦 itho-baru</b> — Next.js web project</summary>
-
-🔗 https://github.com/strotaw/itho-baru
-
-</details>
-
-<details>
-<summary><b>📡 itho_backend</b> — backend project</summary>
-
-🔗 https://github.com/strotaw/itho_backend
-
-</details>
-
----
 <p align="center">
-  <img src="https://raw.githubusercontent.com/strotaw/strotaw/output/snake-dark.svg" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=strotaw&theme=tokyonight" width="92%" alt="Profile Details" />
 </p>
----
-
-<details>
-<summary>🎮 Fun Facts (click)</summary>
-
-- I enjoy **interactive logic** more than static layouts  
-- I like experimenting with small ideas  
-- I prefer learning by building  
-
-</details>
-
----
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=strotaw" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=strotaw&theme=tokyonight" width="45%" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=strotaw&theme=tokyonight" width="45%" alt="Repos per Language" />
 </p>
-
-
----
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=strotaw&style=flat" />
+  <img src="https://streak-stats.demolab.com?user=strotaw&theme=tokyonight&hide_border=true" width="60%" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/strotaw/strotaw/output/snake-dark.svg" width="92%" alt="Contribution Snake" />
+</p>
 
-## 📫 Contact
-- 📸 Instagram: https://instagram.com/s.trotaw  
-- 📭 Email: akmalzahir931@gmail.com
+<!-- ===== FOOTER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,25:1F6FEB,55:1A1B27,100:0D1117&height=120&section=footer" width="100%" alt="Footer Wave" />
+</p>
